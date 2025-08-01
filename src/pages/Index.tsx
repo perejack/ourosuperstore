@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background smooth-scroll prevent-layout-shift">
+    <div className="min-h-screen bg-background overflow-hidden">
       <Header />
       <HeroSection />
       <CategoriesSection />

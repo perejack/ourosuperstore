@@ -42,7 +42,7 @@ const HeroSection = () => {
 
             <div className="relative">
               <div className="grid grid-cols-2 gap-4">
-                <Card className="superstore-card transform rotate-3 hover:rotate-0 transition-transform duration-300 overflow-hidden">
+                <Card className="superstore-card transition-transform duration-300 overflow-hidden">
                   <CardContent className="p-0 relative h-48">
                     <img
                       src={specialOfferImg}
@@ -60,7 +60,7 @@ const HeroSection = () => {
                   </CardContent>
                 </Card>
                 
-                <Card className="superstore-card transform -rotate-3 hover:rotate-0 transition-transform duration-300 mt-8 overflow-hidden">
+                <Card className="superstore-card transition-transform duration-300 mt-8 overflow-hidden">
                   <CardContent className="p-0 relative h-48">
                     <img
                       src={qualityProductsBg}
